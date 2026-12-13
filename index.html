@@ -4,20 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0b1f9c">
+<meta name="theme-color" content="#0a0a0b">
 <title>Omar Magdy, Sales Representative</title>
 <meta name="description" content="Omar Magdy, Sales Representative. Tap to call, message or email.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Omar Magdy, Sales Representative">
 <meta property="og:description" content="Tap to call, message or email.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f9c'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='600' fill='%23ffffff' text-anchor='middle'%3EOM%3C/text%3E%3C/svg%3E">
-<style>
-html, body, #root { height: 100%; }   /* the File shell supplied this; min-height:100% needs it */
-:root {
-    --ds-page: #0b1f9c;
-    --ds-font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-}
-html, body, #root { margin: 0; min-height: 100%; }
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='600' fill='%23ffffff' text-anchor='middle'%3EOM%3C/text%3E%3C/svg%3E">
+<style>html, body, #root { margin: 0; min-height: 100%; }
 body { background: var(--ds-page); }
 
 .omc-page {
@@ -143,6 +137,33 @@ body { background: var(--ds-page); }
     .omc-photo { width: 136px; height: 136px; }
     .omc-name { font-size: 31px; }
 }
+
+/* --- black treatment: the card's material, same layout as the blue edition --- */
+html, body, #root { height: 100%; }   /* the File shell supplied this; min-height:100% needs it */
+:root {
+    --ds-page: #0a0a0b;
+    --ds-font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+body { background: #0a0a0b; }
+
+.omc-page {
+    --omc-pale: #a3a3a8;
+    --omc-hairline: rgba(255, 255, 255, 0.13);
+    --omc-panel: rgba(255, 255, 255, 0.055);
+    --omc-panel-hover: rgba(255, 255, 255, 0.1);
+    background-color: #0a0a0b;
+    background-image:
+        linear-gradient(112deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 40%),
+        linear-gradient(180deg, #1e1e22 0%, #191a1d 18%, #131417 40%, #0d0e10 64%, #08080a 84%, #060607 100%);
+}
+
+.omc-photo {
+    border-color: rgba(214, 214, 214, 0.85);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.omc-icon { color: #a3a3a8; }
+.omc-note { color: rgba(206, 206, 211, 0.6); }
 </style>
 </head>
 <body>
