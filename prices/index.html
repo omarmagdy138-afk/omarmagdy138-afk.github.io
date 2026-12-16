@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex,nofollow">
+<title>أسعار سامسونج</title>
+<style>
+  :root{
+    --ink:#111827; --grey:#6b7280; --line:#e5e7eb; --bg:#f6f7f9;
+    --green:#15803d; --green-bg:#ecfdf3; --green-line:#a7e3bf;
+    --red:#b91c1c; --blue:#1d4ed8;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans Arabic",sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;padding:14px 16px 12px;
+    border-radius:0 0 18px 18px;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+  h1{font-size:20px;margin:0 0 2px;font-weight:700;letter-spacing:.2px}
+  .sub{font-size:12.5px;color:#9ca3af;margin-bottom:10px}
+  .searchwrap{position:relative}
+  input[type=search]{width:100%;font-size:18px;padding:13px 14px;border-radius:12px;border:0;
+    background:#fff;color:var(--ink);outline:none;font-family:inherit}
+  input[type=search]::placeholder{color:#9ca3af;font-size:15px}
+  main{padding:14px 12px 28px;max-width:560px;margin:0 auto}
+  .card{background:#fff;border-radius:16px;padding:14px 14px 12px;margin:0 0 12px;
+    box-shadow:0 1px 3px rgba(17,24,39,.08);border:1px solid var(--line)}
+  .mname{font-size:19px;font-weight:700;line-height:1.25;direction:ltr;text-align:right;unicode-bidi:plaintext}
+  .variant{font-size:12.5px;color:var(--grey);margin:3px 0 10px;line-height:1.35}
+  .prices{display:grid;grid-template-columns:1fr auto auto;gap:0;align-items:center}
+  .prow{display:contents}
+  .prow > div{padding:10px 8px;border-top:1px solid var(--line);font-size:15px}
+  .shop{color:#374151;font-weight:600;direction:ltr;text-align:right}
+  .num{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;direction:ltr;text-align:left;white-space:nowrap}
+  .date{font-size:10.5px;color:#9ca3af;direction:ltr;text-align:left;white-space:nowrap;padding-right:2px}
+  .n{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+  .cheap .shop{color:var(--green)}
+  .cheap .num{color:var(--green)}
+  .cheap{background:var(--green-bg)}
+  .cheap > div:first-child{border-radius:0 10px 10px 0}
+  .cheap > div:last-child{border-radius:10px 0 0 10px}
+  .chip{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--green);
+    border-radius:999px;padding:2px 7px;margin-inline-start:6px;vertical-align:2px}
+  .was{font-size:11.5px;color:var(--grey);text-decoration:line-through;font-weight:500;margin-inline-start:5px}
+  .branch .shop{color:var(--blue)}
+  .branch .num{color:var(--blue)}
+  .verdict{margin-top:10px;font-size:14px;line-height:1.5;color:#111827;background:#f3f4f6;
+    border-radius:10px;padding:9px 11px}
+  .verdict b{font-weight:700}
+  .verdict .l{direction:ltr;unicode-bidi:isolate}
+  .oos{font-size:11px;color:var(--red);font-weight:700;background:#fef2f2;border:1px solid #fecaca;
+    border-radius:999px;padding:1px 6px;margin-inline-start:6px;white-space:nowrap}
+  .note{font-size:12px;color:var(--grey);margin:-6px 0 9px;line-height:1.4;text-align:right}
+  .empty{text-align:center;color:var(--grey);padding:26px 10px;font-size:15px;line-height:1.6}
+  .hint{font-size:12.5px;color:var(--grey);margin:2px 4px 12px;line-height:1.5}
+  footer{max-width:560px;margin:0 auto;padding:0 16px 26px;font-size:11.5px;color:var(--grey);line-height:1.6;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>أسعار سامسونج</h1>
+  <div class="sub">آخر تحديث 16/12/2026 · 5 متاجر</div>
+  <div class="searchwrap">
+    <input id="q" type="search" inputmode="search" autocomplete="off" autocorrect="off" spellcheck="false"
+      placeholder="اكتب كود الموديل: A07 أو U8000H" aria-label="بحث">
+  </div>
+</header>
+<main id="out"></main>
+<footer>
+  الأسعار بالجنيه المصري، من صفحة المنتج نفسها لكل متجر، لنفس النسخة بالظبط.<br>
+  بتتحدث كل يوم الصبح.
+</footer>
+<script>
+const DATA = {"updated":"2026-12-16","stores":["B.Tech","Carrefour","Raya","Sharaf DG","Cairo Sales"],"models":[{"model":"Galaxy A07 128GB/6GB 4G","label":null,"note":"","category":"Mobiles","offers":[{"retailer":"B.Tech","price":12599,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":12747,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":12999,"was":16249,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":11799,"was":13679,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"Galaxy A17 256GB/8GB 4G","label":null,"note":"","category":"Mobiles","offers":[{"retailer":"B.Tech","price":17449,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":20200,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":19999,"was":22999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":17099,"was":21659,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"Galaxy A27 128GB/8GB 5G","label":"Black","note":"كايرو سيلز عندها 256 جيجا بس بـ 25,637","category":"Mobiles","offers":[{"retailer":"B.Tech","price":20410,"was":22450,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":22450,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":20999,"was":26249,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":21899,"was":22001,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"Galaxy A37 256GB/8GB 5G","label":"Charcoal","note":"","category":"Mobiles","offers":[{"retailer":"B.Tech","price":24399,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":27340,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":29999,"was":37499,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":29899,"was":32375,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"Galaxy S26 256GB/12GB","label":null,"note":"","category":"Mobiles","offers":[{"retailer":"B.Tech","price":50155,"was":null,"checked":"2026-12-16","stock":"in"},{"retailer":"Raya","price":50999,"was":63749,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":51999,"was":58139,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"Galaxy S26 Ultra 256GB/12GB","label":null,"note":"","category":"Mobiles","offers":[{"retailer":"B.Tech","price":72800,"was":null,"checked":"2026-12-16","stock":"in"},{"retailer":"Carrefour","price":73500,"was":79300,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":75999,"was":87399,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":73499,"was":82536,"checked":"2026-12-16","stock":"in"},{"retailer":"Cairo Sales","price":77368,"was":87918,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""},{"model":"Galaxy Z Fold8 256GB/12GB","label":"Cream","note":"كايرو سيلز عندها Fold6 بس","category":"Mobiles","offers":[{"retailer":"B.Tech","price":128999,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":128999,"was":161249,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":127999,"was":147059,"checked":"2026-12-16","stock":"out"}],"branch":null,"branch_note":""},{"model":"43\" U8000F 4K","label":"U8000F","note":"كايرو سيلز عندها 43F6000F بدلها","category":"TVs","offers":[{"retailer":"B.Tech","price":16319,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":17799,"was":22249,"checked":"2026-12-16","stock":"out"},{"retailer":"Sharaf DG","price":18999,"was":null,"checked":"2026-12-16","stock":"out"}],"branch":null,"branch_note":""},{"model":"50\" U8000H 4K","label":"U8000H","note":"","category":"TVs","offers":[{"retailer":"B.Tech","price":19139,"was":null,"checked":"2026-12-16","stock":"in"},{"retailer":"Carrefour","price":17999,"was":19999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":18499,"was":21274,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":19599,"was":23999,"checked":"2026-12-16","stock":"in"},{"retailer":"Cairo Sales","price":17499,"was":19885,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""},{"model":"55\" M70H Mini LED","label":"UA55M70H","note":"","category":"TVs","offers":[{"retailer":"B.Tech","price":24999,"was":27999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":25999,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":24999,"was":31249,"checked":"2026-12-16","stock":"out"},{"retailer":"Sharaf DG","price":25799,"was":28999,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"55\" U8000 4K","label":null,"note":"الأكواد مختلفة بين المتاجر","category":"TVs","offers":[{"retailer":"B.Tech","price":24999,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":25607,"was":32009,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":22800,"was":28000,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Cairo Sales","price":21729,"was":24692,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""},{"model":"65\" U8000H 4K","label":"U8000H","note":"","category":"TVs","offers":[{"retailer":"B.Tech","price":26499,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":24999,"was":28999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":26999,"was":33749,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":26999,"was":34999,"checked":"2026-12-16","stock":"out"},{"retailer":"Cairo Sales","price":25499,"was":28976,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""},{"model":"Galaxy Buds4","label":null,"note":"كايرو سيلز عندها Buds3 FE مش Buds4","category":"Wearables","offers":[{"retailer":"B.Tech","price":8800,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":8999,"was":11249,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":8699,"was":9689,"checked":"2026-12-16","stock":"in"}],"branch":null,"branch_note":""},{"model":"Galaxy Watch8 40mm BT","label":"Silver","note":"مقاس 40 عند بي تك ورايا بس","category":"Wearables","offers":[{"retailer":"B.Tech","price":13819,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":17999,"was":20699,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""},{"model":"Galaxy Watch8 44mm BT","label":null,"note":"","category":"Wearables","offers":[{"retailer":"B.Tech","price":12099,"was":null,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Carrefour","price":12888,"was":13999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":16275,"was":20344,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":14399,"was":15275,"checked":"2026-12-16","stock":"out"},{"retailer":"Cairo Sales","price":13826,"was":15711,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""},{"model":"Galaxy Watch8 Classic 46mm BT","label":"White","note":"","category":"Wearables","offers":[{"retailer":"B.Tech","price":12999,"was":15999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Raya","price":23999,"was":29999,"checked":"2026-12-16","stock":"unknown"},{"retailer":"Sharaf DG","price":17499,"was":19220,"checked":"2026-12-16","stock":"unknown"}],"branch":null,"branch_note":""}]};
+const nf = n => n.toLocaleString('en-US');
+const norm = s => (s||'').toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]+/g,'');
+function match(m, q){
+  if(!q) return true;
+  const hay = norm(m.model+' '+m.variant+' '+m.category+' '+m.offers.map(o=>o.retailer).join(' '));
+  return q.split(/\s+/).filter(Boolean).every(t => hay.includes(norm(t)));
+}
+function card(m){
+  const offers = m.offers.slice();
+  let cheapest = null;
+  for(const o of offers) if(o.stock !== 'out' && (!cheapest || o.price < cheapest.price)) cheapest = o;
+  const second = offers.filter(o=>o!==cheapest && o.stock!=='out').sort((a,b)=>a.price-b.price)[0];
+  const newest = offers.map(o=>o.checked).sort().pop();
+  const rows = offers.map(o=>{
+    const isCheap = cheapest && o.retailer===cheapest.retailer;
+    const cls = 'prow'+(isCheap?' cheap':'');
+    const d = o.checked === newest ? '' : o.checked.slice(5).split('-').reverse().join('/');
+    const oos = o.stock === 'out' ? '<span class="oos">غير متوفر</span>' : '';
+    return `<div class="${cls}"><div class="shop"><span class="l">${o.retailer}</span>${isCheap?'<span class="chip">الأرخص</span>':''}${oos}</div>
+      <div class="num"><span class="n">${nf(o.price)}</span>${o.was&&o.was>o.price?`<span class="was">${nf(o.was)}</span>`:''}</div>
+      <div class="date">${d}</div></div>`;
+  }).join('');
+  let branchRow = '';
+  if(m.branch){
+    const gap = cheapest ? cheapest.price - m.branch : 0;
+    branchRow = `<div class="prow branch"><div class="shop">براند شوب (عندك)</div>
+      <div class="num"><span class="n">${nf(m.branch)}</span></div><div class="date"></div></div>`;
+  }
+  let verdict = '';
+  if(cheapest){
+    const gap = second ? second.price - cheapest.price : 0;
+    verdict = `الأرخص: <b><span class="l">${cheapest.retailer}</span> <span class="n">${nf(cheapest.price)}</span></b>` +
+      (second ? `<br>أرخص من <span class="l">${second.retailer}</span> بـ <b class="n">${nf(gap)}</b>` : '');
+    if(m.branch){
+      const d = cheapest.price - m.branch;
+      verdict += d > 0
+        ? `<br>سعرك أرخص من أرخص متجر بـ <b class="n">${nf(d)}</b>`
+        : (d < 0 ? `<br>الأرخص أرخص منك بـ <b class="n">${nf(-d)}</b>` : '<br>سعرك زي الأرخص');
+    }
+  }
+  const avail = offers.length < DATA.stores.length
+    ? ` · متاح في ${offers.length} من ${DATA.stores.length}` : '';
+  const head = [m.label, m.category].filter(Boolean).join(' · ') + avail;
+  const noteLine = m.note ? `<div class="note">${m.note}</div>` : '';
+  return `<article class="card"><div class="mname">${m.model}</div>
+    <div class="variant">${head}</div>${noteLine}
+    <div class="prices">${rows}${branchRow}</div>
+    ${verdict?`<div class="verdict">${verdict}</div>`:''}</article>`;
+}
+function render(q){
+  const out = document.getElementById('out');
+  const hits = DATA.models.filter(m => match(m, q));
+  if(!hits.length){
+    out.innerHTML = `<div class="empty">مفيش موديل بالكود ده في القايمة.<br>
+      المتابَع: ${DATA.models.map(m=>m.model).join(' · ')}</div>`;
+    return;
+  }
+  const head = q ? `<div class="hint">${hits.length === 1 ? 'نتيجة واحدة' : hits.length + ' نتائج'}</div>` : '';
+  out.innerHTML = head + hits.map(card).join('');
+}
+const params = new URLSearchParams(location.search + (location.hash.includes('=')?'&'+location.hash.slice(1):''));
+const q0 = params.get('q') || '';
+const input = document.getElementById('q');
+input.value = q0;
+render(q0);
+input.addEventListener('input', () => render(input.value.trim()));
+</script>
+</body>
+</html>
