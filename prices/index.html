@@ -81,7 +81,7 @@ const nf = n => n.toLocaleString('en-US');
 const norm = s => (s||'').toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]+/g,'');
 function match(m, q){
   if(!q) return true;
-  const hay = norm(m.model+' '+m.variant+' '+m.category+' '+m.offers.map(o=>o.retailer).join(' '));
+  const hay = norm(m.model+' '+(m.label||'')+' '+(m.variant||'')+' '+m.category+' '+m.offers.map(o=>o.retailer).join(' '));
   return q.split(/\s+/).filter(Boolean).every(t => hay.includes(norm(t)));
 }
 function card(m){
