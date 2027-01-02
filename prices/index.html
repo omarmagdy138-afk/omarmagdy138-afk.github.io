@@ -108,7 +108,7 @@ function card(m){
   let verdict = '';
   if(cheapestAvail && ret.length){
     verdict = `الأرخص المتوفر: <b><span class="l">${cheapestAvail.retailer}</span> <span class="n">${nf(cheapestAvail.price)}</span></b>` +
-      (secondAvail ? `<br>أرخص من <span class="l">${secondAvail.retailer}</span> بـ <b class="n">${nf(secondAvail.price - cheapestAvail.price)}</b>` : '');
+      (secondAvail && secondAvail.price > cheapestAvail.price ? `<br>أرخص من <span class="l">${secondAvail.retailer}</span> بـ <b class="n">${nf(secondAvail.price - cheapestAvail.price)}</b>` : '');
   }
   if(ret.length && cheapestListed && (!cheapestAvail || cheapestListed.price < cheapestAvail.price)){
     const unk = cheapestListed.stock !== 'in' && !cheapestListed.branch;
